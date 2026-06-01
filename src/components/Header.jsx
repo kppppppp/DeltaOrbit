@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Orbit } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -47,31 +47,9 @@ const Header = () => {
       <Link
         to="/"
         onClick={() => setMobileMenuOpen(false)}
-        style={{ display: 'flex', alignItems: 'center', gap: '10px', fontWeight: '800', fontSize: '1.25rem' }}
+        style={{ display: 'flex', alignItems: 'center', gap: '4px', fontWeight: '800', fontSize: '1.25rem' }}
       >
-        <div style={{ display: 'flex', position: 'relative' }}>
-          <Orbit
-            size={22}
-            className="logo-core"
-            style={{
-              color: 'var(--accent-cyan)',
-              animation: 'spin 12s linear infinite'
-            }}
-          />
-          <span
-            className="logo-ring"
-            style={{
-              position: 'absolute',
-              width: '100%',
-              height: '100%',
-              border: '1.5px dashed var(--accent-magenta)',
-              borderRadius: '50%',
-              transform: 'scale(1.4) rotate(45deg)',
-              boxShadow: '0 0 10px rgba(225, 0, 255, 0.25)',
-              animation: 'spin-reverse 15s linear infinite'
-            }}
-          />
-        </div>
+        <img src="/dol.png" alt="DeltaOrbit Logo" style={{ height: '48px', borderRadius: '4px' }} />
         <span className="gradient-text-white" style={{ fontFamily: 'var(--font-display)', letterSpacing: '-0.01em' }}>
           Delta<span style={{ color: 'var(--accent-cyan)' }}>Orbit</span>
         </span>

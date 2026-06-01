@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Orbit, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const IntroPreloader = ({ onComplete, volume = 0.3 }) => {
@@ -289,16 +289,17 @@ const IntroPreloader = ({ onComplete, volume = 0.3 }) => {
             }}
           />
 
-          {/* Glowing central orbit core (grows between 30% and 100% progress) */}
-          <Orbit 
-            size={36} 
+          {/* Glowing central logo (grows between 30% and 100% progress) */}
+          <img 
+            src="/dol.png" 
+            alt="DeltaOrbit Logo" 
             style={{ 
-              color: 'var(--accent-cyan)',
+              height: '120px',
               filter: `drop-shadow(0 0 ${8 * coreOpacity}px var(--accent-cyan))`,
               transform: `scale(${coreScale})`,
               opacity: coreOpacity,
               transition: 'transform 0.2s ease-out, opacity 0.2s ease-out',
-              animation: progress === 100 ? 'pulse-glow 1.5s infinite alternate' : 'none'
+              animation: progress === 100 ? 'pulse-glow 1.5s infinite alternate' : 'spin 12s linear infinite'
             }} 
           />
 
