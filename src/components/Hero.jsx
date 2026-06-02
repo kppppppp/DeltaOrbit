@@ -137,9 +137,10 @@ const Hero = () => {
           ref={badgeRef} 
           style={{ 
             display: 'inline-flex',
-            marginTop: '40px',
+         marginTop: window.innerWidth <= 768 ? '300px' : '0px',
             marginBottom: '0px'
           }}
+  
         >
           <div className="cyber-badge neon-glow-cyan">
             <span className="cyber-badge-dot" />
@@ -153,7 +154,7 @@ const Hero = () => {
           ref={titleRef}
           className="gradient-text-white"
           style={{
-            fontSize: '5.10rem',
+            fontSize: '5.20rem',
             lineHeight: '1.08',
             letterSpacing: '-0.035em',
             fontFamily: 'var(--font-display)',

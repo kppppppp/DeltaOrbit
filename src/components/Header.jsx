@@ -111,7 +111,8 @@ const Header = () => {
           color: 'var(--text-primary)',
           cursor: 'pointer',
           display: 'none',
-          padding: '4px'
+          padding: '4px',
+
         }}
       >
         {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
